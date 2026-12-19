@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200"
+     preserveAspectRatio="xMidYMid meet" role="img"
+     aria-labelledby="pressBancaTitulo pressBancaDesc" shape-rendering="geometricPrecision">
+  <title id="pressBancaTitulo">Press de banca</title>
+  <desc id="pressBancaDesc">Persona acostada en un banco con los pies apoyados en el suelo, bajando la barra hasta el pecho y empujándola de nuevo hacia arriba.</desc>
+
+  <!-- Paleta con valores de respaldo: la app inyecta los colores del tema desde Compose. -->
+  <style>
+    :root {
+      --ex-figure: #E6E8DB;
+      --ex-detail: #171A11;
+      --ex-accent: #D4F25A;
+      --ex-bench: #90937F;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --ex-figure: #2E3A12;
+        --ex-detail: #F8F8F0;
+        --ex-accent: #4A6200;
+        --ex-bench: #767967;
+      }
+    }
+    .figure { fill: var(--ex-figure); }
+    .figure-line { fill: none; stroke: var(--ex-figure); stroke-linecap: round; stroke-linejoin: round; }
+    /* Halo del color del fondo: separa el miembro del cuerpo que tiene detrás. */
+    .limb-halo { fill: none; stroke: var(--ex-detail); stroke-linecap: round; stroke-linejoin: round; }
+    .detail { fill: var(--ex-detail); }
+    .detail-line { fill: none; stroke: var(--ex-detail); stroke-linecap: round; stroke-linejoin: round; }
+    .accent { fill: var(--ex-accent); }
+    .accent-line { fill: none; stroke: var(--ex-accent); stroke-linecap: round; }
+    .bench { fill: var(--ex-bench); }
+    .bench-line { fill: none; stroke: var(--ex-bench); stroke-linecap: round; stroke-linejoin: round; }
+    .hand { fill: var(--ex-figure); stroke: var(--ex-detail); stroke-width: 2.5; }
+  </style>
+
+  <!-- Suelo y sombra -->
+  <ellipse class="bench" cx="130" cy="184" rx="102" ry="4.5" opacity=".12"/>
+  <line class="bench-line" x1="20" y1="180" x2="320" y2="180" stroke-width="2" opacity=".35"/>
+
+  <!-- Banco: patas, travesaño, almohadilla y canto -->
+  <path class="bench-line" d="M74 154 L62 179" stroke-width="8"/>
+  <path class="bench-line" d="M186 154 L196 179" stroke-width="8"/>
+  <line class="bench-line" x1="54" y1="180" x2="72" y2="180" stroke-width="5"/>
+  <line class="bench-line" x1="190" y1="180" x2="208" y2="180" stroke-width="5"/>
+  <line class="bench-line" x1="68" y1="169" x2="190" y2="169" stroke-width="4" opacity=".3"/>
+  <rect class="bench" x="44" y="140" width="166" height="14" rx="7"/>
+  <line class="bench-line" x1="48" y1="153" x2="204" y2="153" stroke-width="2" opacity=".3"/>
+
+  <!-- Brazo lejano: por detrás del torso, se intuye con menor opacidad -->
+  <path class="figure-line" stroke-width="10" opacity=".45" d="M110 118 L133 88 L156 58">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" calcMode="spline"
+             keyTimes="0; 0.05; 0.38; 0.48; 0.70; 0.90; 1"
+             keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.30 0 0.40 1; 0 0 1 1; 0 0 1 1"
+             values="M110 118 L133 88 L156 58; M110 118 L133 88 L156 58; M110 118 L143 137 L156 102; M110 118 L143 137 L156 102; M110 118 L133 88 L156 58; M110 118 L133 88 L156 58; M110 118 L133 88 L156 58"/>
+  </path>
+
+  <!-- Torso, hombro y cabeza apoyada en la almohadilla -->
+  <rect class="figure" x="78" y="106" width="108" height="34" rx="17"/>
+  <circle class="figure" cx="112" cy="116" r="13"/>
+  <circle class="figure" cx="64" cy="127" r="13"/>
+
+  <!-- Pierna cercana: muslo sobre el borde, rodilla flexionada, espinilla y zapatilla -->
+  <path class="limb-halo" d="M176 132 L220 146" stroke-width="21"/>
+  <path class="figure-line" d="M176 132 L220 146" stroke-width="17"/>
+  <path class="limb-halo" d="M220 146 L226 169" stroke-width="16"/>
+  <path class="figure-line" d="M220 146 L226 169" stroke-width="12"/>
+  <path class="figure" d="M216 180 Q214 171 223 170 L236 169 Q246 169 248 177 L249 180 Z"/>
+  <path class="detail-line" d="M219 178 L246 178" stroke-width="2" opacity=".45"/>
+
+  <!-- Brazo cercano: hombro, codo y muñeca con flexión real -->
+  <path class="limb-halo" stroke-width="14.5" d="M120 114 L130 86 L140 58">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" calcMode="spline"
+             keyTimes="0; 0.05; 0.38; 0.48; 0.70; 0.90; 1"
+             keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.30 0 0.40 1; 0 0 1 1; 0 0 1 1"
+             values="M120 114 L130 86 L140 58; M120 114 L130 86 L140 58; M120 114 L144 131 L140 102; M120 114 L144 131 L140 102; M120 114 L130 86 L140 58; M120 114 L130 86 L140 58; M120 114 L130 86 L140 58"/>
+  </path>
+  <path class="figure-line" stroke-width="11" d="M120 114 L130 86 L140 58">
+    <animate attributeName="d" dur="4.6s" repeatCount="indefinite" calcMode="spline"
+             keyTimes="0; 0.05; 0.38; 0.48; 0.70; 0.90; 1"
+             keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.30 0 0.40 1; 0 0 1 1; 0 0 1 1"
+             values="M120 114 L130 86 L140 58; M120 114 L130 86 L140 58; M120 114 L144 131 L140 102; M120 114 L144 131 L140 102; M120 114 L130 86 L140 58; M120 114 L130 86 L140 58; M120 114 L130 86 L140 58"/>
+  </path>
+
+  <!-- Barra con discos y manos, sincronizada con la trayectoria de los brazos -->
+  <g id="barra">
+    <animateTransform attributeName="transform" type="translate"
+                      dur="4.6s" repeatCount="indefinite" calcMode="spline"
+                      keyTimes="0; 0.05; 0.38; 0.48; 0.70; 0.90; 1"
+                      keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.30 0 0.40 1; 0 0 1 1; 0 0 1 1"
+                      values="0 0; 0 0; 0 44; 0 44; 0 0; 0 0; 0 0"/>
+    <line class="accent-line" x1="76" y1="58" x2="224" y2="58" stroke-width="6"/>
+    <g>
+      <circle class="accent" cx="96" cy="58" r="15"/>
+      <circle class="detail-line" cx="96" cy="58" r="5.5" stroke-width="3"/>
+      <circle class="accent" cx="204" cy="58" r="15"/>
+      <circle class="detail-line" cx="204" cy="58" r="5.5" stroke-width="3"/>
+      <circle class="accent" cx="114" cy="58" r="11"/>
+      <circle class="detail-line" cx="114" cy="58" r="3.5" stroke-width="2.5"/>
+      <circle class="accent" cx="186" cy="58" r="11"/>
+      <circle class="detail-line" cx="186" cy="58" r="3.5" stroke-width="2.5"/>
+    </g>
+    <circle class="hand" cx="140" cy="58" r="5.5"/>
+    <circle class="hand" cx="156" cy="58" r="5.5"/>
+  </g>
+</svg>

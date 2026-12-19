@@ -1,0 +1,210 @@
+<resources>
+    <string name="app_name">GymTracker</string>
+    <string name="app_subtitle">Entrenamiento local</string>
+
+    <string name="nav_routine">Rutina</string>
+    <string name="nav_session">Entrenar</string>
+    <string name="nav_stats">Estadísticas</string>
+    <string name="nav_backup">Respaldo</string>
+
+    <string name="routine_title">Rutina</string>
+    <string name="routine_description">Arma tu split, elige los ejercicios y define cómo se mide el peso en cada uno.</string>
+
+    <string name="split_days">%1$d días</string>
+
+    <string name="routine_list_create">Crear rutina</string>
+    <string name="routine_list_empty_title">Todavía no hay rutinas</string>
+    <string name="routine_list_empty_body">Crea tu primera rutina, elige 3, 4 o 5 días y añade los ejercicios de cada sesión.</string>
+    <string name="routine_list_empty_action">Crear mi primera rutina</string>
+    <string name="routine_list_updated">Actualizada el %1$s</string>
+    <string name="routine_list_delete">Eliminar la rutina %1$s</string>
+    <string name="routine_list_delete_title">¿Eliminar rutina?</string>
+    <string name="routine_list_delete_body">Se borrarán «%1$s» y sus días con sus ejercicios. Las sesiones ya registradas se conservan.</string>
+    <string name="routine_list_delete_confirm">Eliminar</string>
+    <string name="routine_list_cancel">Cancelar</string>
+
+    <string name="routine_new_title">Nueva rutina</string>
+    <string name="routine_new_name_label">Nombre de la rutina</string>
+    <string name="routine_new_name_placeholder">Por ejemplo, Fuerza en casa</string>
+    <string name="routine_new_split_label">Días de entrenamiento</string>
+    <string name="routine_new_confirm">Crear</string>
+    <string name="routine_new_cancel">Cancelar</string>
+
+    <string name="routine_editor_title">Editor de rutina</string>
+    <string name="routine_editor_subtitle">Los cambios se guardan en el teléfono.</string>
+    <string name="routine_editor_back">Volver a las rutinas</string>
+    <string name="routine_editor_name_label">Nombre de la rutina</string>
+    <string name="routine_editor_split_label">Días por semana</string>
+    <string name="routine_editor_unnamed_day">Día sin nombre</string>
+    <string name="routine_editor_day_name_label">Nombre del día</string>
+    <string name="routine_editor_day_focus_label">Enfoque del día</string>
+    <string name="routine_editor_day_focus_placeholder">Pecho, hombro y tríceps</string>
+    <string name="routine_editor_exercises_title">Ejercicios</string>
+    <string name="routine_editor_empty_exercises">Este día aún no tiene ejercicios. Añade el primero para poder guardar la rutina.</string>
+    <string name="routine_editor_add_exercise">Añadir ejercicio</string>
+    <string name="routine_editor_edit_exercise">Editar %1$s</string>
+    <string name="routine_editor_delete_exercise">Quitar %1$s</string>
+    <string name="routine_editor_save">Guardar rutina</string>
+    <string name="routine_editor_saving">Guardando…</string>
+    <string name="routine_editor_load_error">No se pudo cargar la rutina. Vuelve e inténtalo de nuevo.</string>
+    <string name="routine_editor_issues_title">Revisa antes de guardar</string>
+    <string name="routine_editor_save_error">No se pudo guardar. Inténtalo de nuevo.</string>
+    <string name="routine_editor_split_confirm_title">¿Cambiar la división?</string>
+    <string name="routine_editor_split_confirm_body">Los días que sobran tienen ejercicios y se quitarán del borrador si pasas a %1$d días.</string>
+    <string name="routine_editor_split_confirm_action">Cambiar</string>
+    <string name="routine_editor_split_confirm_cancel">Cancelar</string>
+    <string name="routine_exercise_summary_value">%1$d series · %2$s</string>
+    <string name="routine_exercise_reps_range">%1$d-%2$d reps</string>
+    <string name="routine_exercise_reps_fixed">%1$d reps</string>
+    <string name="routine_exercise_rpe">RPE %1$s</string>
+    <string name="routine_exercise_load">%1$s · %2$s</string>
+    <string name="routine_exercise_machine_load">Pila de máquina · %1$s</string>
+
+    <string name="exercise_add_title">Nuevo ejercicio</string>
+    <string name="exercise_edit_title">Editar ejercicio</string>
+    <string name="exercise_name_label">Nombre del ejercicio</string>
+    <string name="exercise_name_placeholder">Press de banca</string>
+    <string name="exercise_name_error">Escribe un nombre.</string>
+    <string name="exercise_name_duplicate">Ya hay un ejercicio con ese nombre en este día.</string>
+    <string name="exercise_muscle_groups_label">Grupos musculares</string>
+    <string name="exercise_muscle_groups_hint">Elige uno o varios.</string>
+    <string name="exercise_muscle_groups_error">Elige al menos un grupo muscular.</string>
+    <string name="exercise_muscle_groups_choose">Elegir grupos</string>
+    <string name="exercise_muscle_groups_edit">Editar grupos (%1$d)</string>
+    <string name="exercise_muscle_picker_done">Listo</string>
+    <string name="exercise_equipment_label">Equipo</string>
+    <string name="exercise_weight_unit_label">Unidad de peso</string>
+    <string name="exercise_load_mode_label">Modo de carga</string>
+    <string name="exercise_machine_note">En máquina se registra la carga total de la pila.</string>
+    <string name="exercise_rep_mode_label">Objetivo de repeticiones</string>
+    <string name="rep_mode_range">Rango de reps</string>
+    <string name="rep_mode_fixed">Repeticiones fijas</string>
+    <string name="exercise_sets_label">Series</string>
+    <string name="exercise_reps_min_label">Reps mín.</string>
+    <string name="exercise_reps_max_label">Reps máx.</string>
+    <string name="exercise_reps_fixed_label">Reps fijas</string>
+    <string name="exercise_sets_error">Entre 1 y 8 series.</string>
+    <string name="exercise_reps_error">Entre 1 y 50 reps, con el máximo igual o mayor que el mínimo.</string>
+    <string name="exercise_reps_fixed_error">Entre 1 y 50 reps.</string>
+    <string name="exercise_rpe_label">RPE objetivo (1-10, opcional)</string>
+    <string name="exercise_rpe_placeholder">8 o 8,5</string>
+    <string name="exercise_rpe_hint">En pasos de 0,5. Vacío = sin objetivo.</string>
+    <string name="exercise_rpe_error">Entre 1 y 10, en pasos de 0,5.</string>
+    <string name="exercise_rpe_remove">Sin RPE</string>
+    <string name="exercise_details_title">Equipo y carga</string>
+    <string name="exercise_save">Guardar ejercicio</string>
+    <string name="exercise_cancel">Cancelar</string>
+
+    <string name="muscle_pecho">Pecho</string>
+    <string name="muscle_espalda">Espalda</string>
+    <string name="muscle_lumbar">Lumbar</string>
+    <string name="muscle_hombros">Hombros</string>
+    <string name="muscle_biceps">Bíceps</string>
+    <string name="muscle_triceps">Tríceps</string>
+    <string name="muscle_antebrazo">Antebrazo</string>
+    <string name="muscle_trapecio">Trapecio</string>
+    <string name="muscle_cuadriceps">Cuádriceps</string>
+    <string name="muscle_femorales">Femorales</string>
+    <string name="muscle_gluteos">Glúteos</string>
+    <string name="muscle_gemelos">Gemelos</string>
+    <string name="muscle_abdomen">Abdomen</string>
+    <string name="equipment_free_weight">Peso libre</string>
+    <string name="equipment_machine">Máquina</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_lb">lb</string>
+    <string name="load_total">Peso total</string>
+    <string name="load_per_side">Por mancuerna o lado</string>
+
+    <string name="session_title">Entrenamiento</string>
+    <string name="session_home_description">Elige el día que toca y registra cada serie sin soltar el teléfono.</string>
+    <string name="session_home_start">Entrenar</string>
+    <string name="session_home_start_error">No se pudo empezar la sesión. Inténtalo de nuevo.</string>
+    <string name="session_home_last_session">Última sesión: %1$s</string>
+    <string name="session_home_day_empty">Añade ejercicios a este día desde la rutina.</string>
+    <string name="session_home_unfinished_title">Sesión sin terminar</string>
+    <string name="session_home_unfinished_body">«%1$s» · %2$s, empezada a las %3$s.</string>
+    <string name="session_home_unfinished_note">Termínala o descártala para empezar otra.</string>
+    <string name="session_home_continue">Continuar sesión</string>
+    <string name="session_home_empty_title">Sin rutinas para entrenar</string>
+    <string name="session_home_empty_body">Crea una rutina con sus ejercicios y vuelve aquí para empezar la primera sesión.</string>
+    <string name="session_home_empty_action">Ir a las rutinas</string>
+    <plurals name="session_home_day_exercises">
+        <item quantity="one">%1$d ejercicio</item>
+        <item quantity="other">%1$d ejercicios</item>
+    </plurals>
+
+    <string name="session_active_started_at">Empezada a las %1$s</string>
+    <string name="session_active_finish">Terminar</string>
+    <string name="session_active_finish_title">¿Terminar la sesión?</string>
+    <string name="session_active_finish_body">Se guardará en el historial con las series registradas.</string>
+    <string name="session_active_finish_empty_body">No has registrado ninguna serie, así que no se guardará la sesión.</string>
+    <string name="session_active_finish_confirm">Terminar</string>
+    <string name="session_active_cancel">Cancelar</string>
+    <string name="session_active_discard">Descartar sesión</string>
+    <string name="session_active_discard_title">¿Descartar la sesión?</string>
+    <string name="session_active_discard_body">Se borrarán las series registradas en esta sesión.</string>
+    <string name="session_active_discard_confirm">Descartar</string>
+    <string name="session_active_close_error">No se pudo cerrar la sesión. Inténtalo de nuevo.</string>
+    <string name="session_active_load_error">No se pudo cargar la sesión.</string>
+    <string name="session_active_back">Volver</string>
+    <string name="session_active_no_exercises">Este día no tiene ejercicios. Añádelos desde la rutina para poder entrenar.</string>
+
+    <string name="session_rest_title">Descanso entre series</string>
+    <string name="session_rest_preset">%1$d s</string>
+    <string name="session_rest_running">Descansando</string>
+    <string name="session_rest_skip">Saltar</string>
+
+    <string name="session_technique_show">Mostrar la técnica</string>
+    <string name="session_technique_hide">Ocultar la técnica</string>
+
+    <string name="session_set_number">Serie %1$d</string>
+    <string name="session_set_weight_label">Peso</string>
+    <string name="session_set_reps_label">Reps</string>
+    <string name="session_set_log">Registrar la serie %1$d</string>
+    <string name="session_set_delete">Borrar la serie %1$d</string>
+    <string name="session_set_previous">Última vez: %1$s × %2$d</string>
+    <string name="session_set_no_previous">Sin registro previo</string>
+    <string name="session_set_logged_value">%1$s %2$s · %3$d reps</string>
+    <string name="session_set_logged_rpe">RPE %1$s</string>
+    <string name="session_set_rpe_label">RPE (opcional)</string>
+    <string name="session_set_rpe_target">Objetivo: RPE %1$s</string>
+    <string name="session_set_rpe_error">Entre 1 y 10, en pasos de 0,5.</string>
+    <string name="session_set_weight_error">Escribe un peso válido.</string>
+    <string name="session_set_reps_error">Entre 1 y 200 reps.</string>
+    <string name="session_set_save_error">No se pudo guardar. Inténtalo de nuevo.</string>
+
+    <string name="session_comparison_improved">Mejor que la última vez · +%1$s kg</string>
+    <string name="session_comparison_worse">Por debajo de la última vez · −%1$s kg</string>
+    <string name="session_comparison_equal">Mismo volumen que la última vez</string>
+    <string name="session_comparison_first">Primera vez con este ejercicio</string>
+    <string name="session_set_delta">Diferencia: %1$s</string>
+    <string name="session_set_delta_weight">%1$s %2$s</string>
+    <string name="session_set_delta_reps">%1$s reps</string>
+    <string name="session_set_delta_equal">Igual que la última vez</string>
+    <string name="session_set_delta_none">Sin referencia anterior</string>
+
+    <string name="exercise_technique_label">Técnica animada</string>
+    <string name="exercise_bench_press">Press de banca</string>
+    <string name="exercise_bench_press_cue">Pecho arriba, escápulas firmes y barra al esternón.</string>
+    <string name="exercise_bench_press_animation">Animación de la técnica de press de banca</string>
+
+    <string name="stats_title">Estadísticas</string>
+    <string name="stats_description">Consulta cómo evoluciona cada levantamiento a lo largo del tiempo.</string>
+    <string name="stats_feature_top_title">Peso máximo</string>
+    <string name="stats_feature_top_body">El mejor registro de cada ejercicio, respetando su modo de carga.</string>
+    <string name="stats_feature_volume_title">Volumen</string>
+    <string name="stats_feature_volume_body">Series, repeticiones y kilos trabajados en cada sesión.</string>
+    <string name="stats_feature_history_title">Historial por sesión</string>
+    <string name="stats_feature_history_body">La progresión completa, ordenada para ver qué cambió.</string>
+    <string name="stats_footnote">Paso 1 listo: las gráficas se conectarán al historial local en la siguiente etapa.</string>
+
+    <string name="backup_title">Respaldo</string>
+    <string name="backup_description">Tus rutinas y tu historial viven en el teléfono. Exporta o importa cuando quieras.</string>
+    <string name="backup_feature_json_title">JSON completo</string>
+    <string name="backup_feature_json_body">Rutinas, sesiones y series en un solo archivo portable.</string>
+    <string name="backup_feature_csv_title">CSV de entrenamientos</string>
+    <string name="backup_feature_csv_body">Un registro plano de las series para abrir fuera de la app.</string>
+    <string name="backup_feature_offline_title">Sin nube</string>
+    <string name="backup_feature_offline_body">La copia se genera en el dispositivo y no depende de una cuenta.</string>
+    <string name="backup_footnote">Paso 1 listo: la exportación e importación se añaden en la siguiente etapa.</string>
+</resources>
